@@ -1,2 +1,2 @@
-# IT-troubleshooting-case-study
+# IT Troubleshooting Case Study
 
